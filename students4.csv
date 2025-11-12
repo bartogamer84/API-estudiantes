@@ -1,0 +1,10 @@
+Nombre,Apellido,Edad,Sexo,Calificacion
+Ana,Martínez,22,F,90
+Luis,García,,M,85
+Ana,Martínez,22,F,90
+Carlos,,30,M,?
+Lucía,Suarez,25,f,78
+Juan,Pérez,diecinueve,M,88
+Marta,Gómez,28,F,NaN
+Jose,Gomez,27,M,
+Julia,López,24,F,91
